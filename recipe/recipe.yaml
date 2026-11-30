@@ -1,14 +1,14 @@
 context:
   name: cryspy
-  version: "0.18.0"
+  version: "0.21.0"
 
 package:
   name: ${{ name|lower }}
   version: ${{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/47/6a/b6a9977cc8928096d58b524a4cf779919b413af0ebc14c9586a679746bf0/cryspy-${{ version }}.tar.gz
-  sha256: c0e33311ee3eb56d800198297d850955e9f55ef58596c0836a67036fc520b4d9
+  url: https://files.pythonhosted.org/packages/8b/e0/5efba114ac09cc304cc3b3ad840d99caf2ae06d654251663aa52c6b6bc60/cryspy-${{ version }}.tar.gz
+  sha256: c2e0e7d2a142575e8a8525a0a8995f87c67ada3f42b1049ebcdea74c34f65b0d
 
 build:
   number: 0
